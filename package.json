@@ -1,0 +1,12 @@
+{
+  "name": "delivery-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "bootstrap": "npm install --workspaces",
+    "lint": "echo 'Add lint scripts'"
+  }
+}
